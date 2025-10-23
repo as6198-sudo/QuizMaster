@@ -1,0 +1,25 @@
+What is the capital of France?|Paris|London|Berlin|Rome|1
+What is the largest planet in our solar system?|Earth|Jupiter|Saturn|Mars|2
+Who wrote Romeo and Juliet?|Charles Dickens|William Shakespeare|Jane Austen|Mark Twain|2
+What is the chemical symbol for Gold?|Go|Gd|Au|Ag|3
+Which country is home to the Eiffel Tower?|Italy|Spain|France|Germany|3
+What is the smallest country in the world?|Monaco|Vatican City|Liechtenstein|San Marino|2
+What is the capital of Japan?|Seoul|Beijing|Tokyo|Bangkok|3
+Who painted the Mona Lisa?|Vincent van Gogh|Pablo Picasso|Leonardo da Vinci|Michelangelo|3
+What is the largest ocean on Earth?|Atlantic Ocean|Indian Ocean|Arctic Ocean|Pacific Ocean|4
+What is the capital of Australia?|Sydney|Melbourne|Brisbane|Canberra|4
+Who wrote Harry Potter?|J.R.R. Tolkien|J.K. Rowling|George R.R. Martin|Stephen King|2
+What is the chemical symbol for Silver?|Si|Ag|Au|Al|2
+Which planet is known as the Red Planet?|Venus|Mars|Mercury|Jupiter|2
+What is the capital of India?|Mumbai|Bangalore|New Delhi|Kolkata|3
+Who invented the telephone?|Thomas Edison|Alexander Graham Bell|Nikola Tesla|Benjamin Franklin|2
+What is the largest desert in the world?|Sahara|Arabian|Gobi|Kalahari|1
+What is the capital of Brazil?|Rio de Janeiro|São Paulo|Brasília|Salvador|3
+Who wrote 1984?|George Orwell|Aldous Huxley|Ray Bradbury|Isaac Asimov|1
+What is the chemical symbol for Iron?|Fe|Ir|In|I|1
+What is the capital of Canada?|Toronto|Vancouver|Montreal|Ottawa|4
+How many continents are there?|5|6|7|8|3
+What is the largest mammal in the world?|African Elephant|Giraffe|Blue Whale|Hippopotamus|3
+Who discovered America?|Christopher Columbus|Leif Erikson|Ferdinand Magellan|Vasco da Gama|1
+What is the capital of Mexico?|Cancun|Guadalajara|Mexico City|Monterrey|3
+What is the chemical symbol for Oxygen?|O|O2|Ox|Om|1
